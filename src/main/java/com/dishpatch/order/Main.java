@@ -1,4 +1,4 @@
-package com.dishpatch;
+package com.dishpatch.order;
 
 public class Main {
     public static void main(String[] args) {
